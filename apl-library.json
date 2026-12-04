@@ -1,0 +1,20 @@
+{
+  "name": "sshpubkeys",
+  "package": "sshpubkeys",
+  "version": "1.0.0",
+  "title": "مكتبة sshpubkeys — مكتبة sshpubkeys للغة APL للغة APL",
+  "description": "مكتبة sshpubkeys للغة APL. كلمات عربية للغة APL تلف حزمة sshpubkeys.",
+  "entry": "sshpubkeys_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sshpubkeys"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sshpubkeys"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sshpubkeys"
+}
